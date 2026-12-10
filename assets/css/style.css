@@ -17,6 +17,8 @@ body{
 .Main-Buttons{
     display: flex;
     flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
     gap: 15px;
     padding-left: 30px;
     padding-top: 20px;
@@ -40,8 +42,8 @@ body{
 }
 .description{
     display: flex;
-    justify-content: flex-start;
-    margin-top: -50px;
+    justify-content: center;
+    margin-top: -40px;
     min-height: 70vh;
     padding: 30px;
 }
@@ -61,8 +63,9 @@ body{
 #shorttitle {
     color: #F4D35E;
     display: flex;
-    
+    justify-content: center;
     padding-left: 30px;
+    margin-top: 50px;
  }
 .Main-Part{
     display: block;
