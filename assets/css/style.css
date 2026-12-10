@@ -78,3 +78,11 @@ body{
 .Honesty{
     display: none;
 }
+#honesty-story{
+    display: flex;
+    justify-content: center;
+    margin-top: 70px;
+    width: 100%;
+    height: 600px;
+    border: none;
+}

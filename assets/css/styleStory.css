@@ -1,0 +1,26 @@
+#passages {
+    max-width: 900px;
+    margin: auto;
+}
+
+.passage {
+    background: #343434;
+    color: white;
+    padding: 30px;
+    border-radius: 15px;
+    font-size: 20px;
+}
+
+.link-internal {
+    display: inline-block;
+    background: #555;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 10px;
+    text-decoration: none;
+    margin: 8px;
+}
+
+.link-internal:hover {
+    background: #777;
+}
