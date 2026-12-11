@@ -55,7 +55,6 @@ body{
 #description-text{
     font-family: 'Inter', sans-serif;
     font-style: normal;
-    font-weight: bold;
     color: #D1D5DB;
     max-width: 850px;
     line-height: 1.8;
@@ -78,7 +77,22 @@ body{
 .Honesty{
     display: none;
 }
-#honesty-story{
+.Justice{
+    display: none;
+}
+.Responsibility{
+    display: none;
+}
+.Helpfulness{
+    display: none;
+}
+.Respect{
+    display: none;
+}
+.Quiz{
+    display: none;
+}
+.Stories{
     display: flex;
     justify-content: center;
     margin-top: 70px;
