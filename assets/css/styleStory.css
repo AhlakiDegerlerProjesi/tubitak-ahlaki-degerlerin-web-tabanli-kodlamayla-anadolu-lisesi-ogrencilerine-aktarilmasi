@@ -103,4 +103,20 @@ html,body {
     color: #1F1F1F;
 }
 
+#passages {
+    width: 100% !important;
+    /*max-width: 100% !important;*/
+    margin: 0 auto !important;
+    box-sizing: border-box;
+}
+
+
+.passage {
+    width: 100%;
+    padding: 20px 8px !important;
+    box-sizing: border-box;
+    overflow-wrap: break-word;
+}
+
+
 
