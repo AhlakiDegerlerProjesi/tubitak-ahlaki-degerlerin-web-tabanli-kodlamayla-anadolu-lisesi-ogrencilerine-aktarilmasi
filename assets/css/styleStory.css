@@ -77,6 +77,38 @@ html,body {
     padding: 0 !important;
     min-height: 100vh !important;
 }
+@media screen and (max-width: 768px) {
+
+    #ui-bar {
+        display: block !important;
+        width: 0 !important;
+        overflow: visible !important;
+    }
+
+    #ui-bar-history {
+        display: block !important;
+        position: fixed !important;
+
+        top: 12px !important;
+        left: 12px !important;
+
+        z-index: 99999 !important;
+    }
+
+    #history-backward {
+        display: block !important;
+
+        width: 44px;
+        height: 44px;
+
+        font-size: 30px;
+        color: #D1D5DB !important;
+
+        background: transparent !important;
+        border: none !important;
+        box-shadow: none !important;
+    }
+}
 
 
 
