@@ -105,7 +105,9 @@ html,body {
 
 #passages {
     width: 100% !important;
-    /*max-width: 100% !important;*/
+    max-width: 100% !important;
+    display: flex;
+    justify-content: center;
     margin: 0 auto !important;
     box-sizing: border-box;
 }
@@ -114,6 +116,8 @@ html,body {
 .passage {
     width: 100%;
     padding: 20px 8px !important;
+    position: relative;
+    left: 500px;
     box-sizing: border-box;
     overflow-wrap: break-word;
 }
