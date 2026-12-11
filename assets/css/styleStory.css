@@ -10,117 +10,54 @@
     font-weight: 400;
     font-style: normal;
 }
-html,body {
-    background: #1F1F1F;
-    overflow: hidden !important;
-    font-family: 'Inter', sans-serif;
-    min-height: 100vh;
+
+html, body {
+    margin: 0;
+    padding: 0;
+    background-color: #1F1F1F !important;
+}
+
+
+tw-story {
+    display: block;
     width: 100%;
-}
-
-#ui-bar-toggle,
-#story-banner,
-#story-title,
-#story-author,
-#menu,
-#history-jumpto,
-#history-forward {
-    display: none !important;
-}
-
-
-#ui-bar {
-    background: transparent !important;
-    border: none !important;
-    width: 0 !important;
-    min-width: 0 !important;
-}
-
-
-#ui-bar-history {
-    position: fixed !important;
-    top: 25px;
-    left: 25px;
-    z-index: 9999;
-}
-
-
-#history-backward {
-    display: block !important;
-    margin-left: 250px !important;
-    width: 48px;
-    height: 48px;
-
-    background: transparent !important;
-    border: none !important;
-    box-shadow: none !important;
-
-    color: #D1D5DB !important;
-    font-size: 32px;
-    border-radius: 50%;
-
-    opacity: 0.65;
-    transition: 0.25s;
-}
-#history-backward:disabled {
-    display: none !important;
-}
-
-#history-backward:hover {
-    opacity: 1;
-    transform: translateX(-4px);
-}
-
-#story {
-    width: 100% !important;
-    background: #1F1F1F !important;
-    color: white;
-    margin: 0 auto !important;
-    padding: 0 16px !important;
-    min-height: 100vh !important;
+    min-height: 100vh;
     box-sizing: border-box;
+    padding: 35px !important;
+    align-items: center;
+
+    background-color: #1F1F1F !important;
+    color: #D1D5DB !important;
+
+    font-family: 'IBM plex', sans-serif !important;
+    font-size: 16px;
 }
 
 
+tw-link {
+    display: inline-block;
+    margin: 10px 8px 0 0;
+    padding: 10px 15px;
 
-.link-internal {
-    color: #F4D35E;
+    background-color: #343434;
+    color: #F4D35E !important;
+
+    border-radius: 10px;
     text-decoration: none;
-
-    border-radius: 8px;
-    border: 1px solid #F4D35E;
-    padding: 10px 20px;
-    font-family: 'Inter', sans-serif;
-    font-size: 18px;
+    font-weight: bold;
     cursor: pointer;
     transition: 0.3s;
 }
 
 
-.link-internal:hover{
-    text-decoration: none;
+tw-link:hover {
     background-color: #F4D35E;
-    color: #1F1F1F;
+    color: #343434 !important;
+    text-decoration: none;
+    transform: translateY(-2px);
 }
 
-#passages {
-    width: 100% !important;
-    max-width: 100% !important;
-    display: flex;
-    justify-content: center;
-    margin: 0 auto !important;
-    box-sizing: border-box;
-}
-
-
-.passage {
-    width: 100%;
-    padding: 20px 8px !important;
-    position: relative;
-    left: 500px;
-    box-sizing: border-box;
-    overflow-wrap: break-word;
-}
-
+tw-icon[title="Redo"] {
+    display: none !important;
 
 
