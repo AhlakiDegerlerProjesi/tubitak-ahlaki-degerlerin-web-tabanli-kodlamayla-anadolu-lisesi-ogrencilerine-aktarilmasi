@@ -17,7 +17,9 @@ body{
     margin: 0;
     background-color: #1F1F1F;
     min-height: 100vh;
-    min-width: 100svh;
+    width: 100%;
+    min-width: 0;
+    overflow-x: hidden;
 }
 .Main-Buttons{
     display: flex;
@@ -77,31 +79,61 @@ body{
 }
 .Honesty{
     display: none;
-    min-height: 100%;
+    min-height: 100vh;
 }
 .Justice{
     display: none;
+    min-height: 100vh;
 }
 .Responsibility{
     display: none;
+    min-height: 100vh;
 }
 .Helpfulness{
     display: none;
+    min-height: 100vh;
 }
 .Respect{
     display: none;
+    min-height: 100vh;
 }
 .Story{
-    min-height: 100%;
+    min-height: 100vh;
     width: 100%;
 }
 .Stories{
-    min-height: 100%;
-
+    min-height: 100vh;
     display: flex;
     justify-content: center;
     margin-top: 70px;
     width: 100%;
-    height: 600px;
+    height: auto;
     border: none;
+}
+@media (max-width: 768px) {
+    .Main-Buttons {
+        padding: 12px;
+        gap: 8px;
+    }
+
+    .Main-Buttons button {
+        flex: 1 1 calc(50% - 8px);
+        justify-content: center;
+        padding: 12px 8px;
+        font-size: 14px;
+    }
+
+    .Story {
+        width: 100%;
+        margin: 0;
+    }
+
+    .Stories {
+        display: block;
+        width: 100%;
+        height: calc(100dvh - 90px);
+        min-height: 500px;
+        margin-top: 0;
+        border: 0;
+    }
 }
