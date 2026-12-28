@@ -73,9 +73,11 @@ body{
  }
 .Main-Part{
     display: block;
+
 }
 .Honesty{
     display: none;
+    min-height: 100%;
 }
 .Justice{
     display: none;
@@ -89,10 +91,13 @@ body{
 .Respect{
     display: none;
 }
-.Quiz{
-    display: none;
+.Story{
+    min-height: 100%;
+    width: 100%;
 }
 .Stories{
+    min-height: 100%;
+
     display: flex;
     justify-content: center;
     margin-top: 70px;
